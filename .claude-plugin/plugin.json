@@ -1,0 +1,19 @@
+{
+  "name": "hongkongllc",
+  "version": "1.0.0",
+  "description": "Hong Kong company formation for non-residents: requirements, all-in price, order link, status.",
+  "author": {
+    "name": "Shoshin Labs",
+    "email": "hello@hongkongllc.com"
+  },
+  "homepage": "https://hongkongllc.com/agents",
+  "privacyPolicyUrl": "https://hongkongllc.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/angelocastellani/hongkongllc-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "hongkongllc",
+    "hong-kong-company-formation"
+  ]
+}

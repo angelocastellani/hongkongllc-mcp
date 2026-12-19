@@ -1,0 +1,11 @@
+{
+  "name": "hongkongllc",
+  "version": "1.0.0",
+  "description": "Hong Kong company formation for non-residents: requirements, all-in price, order link, status.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "hongkongllc": {
+      "httpUrl": "https://hongkongllc.com/mcp?src=gemini"
+    }
+  }
+}
